@@ -1,0 +1,13 @@
+# Sample messages for batch testing
+# Run: python classifier.py --batch sample_emails.txt
+
+Congratulations! You won a FREE iPhone! Click here now!
+Hey, are you free for lunch tomorrow?
+URGENT: Your bank account is suspended. Verify now at www.fake.com
+The meeting is rescheduled to 3pm Friday.
+You have been selected for a $1,000,000 lottery prize!
+Can you send me the report by end of day please?
+FREE MONEY! Earn $5000 per week from home guaranteed!
+Happy birthday! Hope you have a great day.
+Your PayPal is blocked! Login immediately to verify.
+I enjoyed reading your article, very insightful!
